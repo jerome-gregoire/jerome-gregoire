@@ -14,7 +14,7 @@
 
 ## A little about me
 
-Creating a lot of things, I like digital and I maked Design Graphic studies. Today I'm interessed in Digital Marketing and Social Media Management. I love make various content in graphic design, typography, 3D Modeling, Ux / Ui Design, Webdesign,...well I'm just a guy who loves discover and touch digital.
+Creating a lot of things, I like digital and I made Design Graphic studies. Today I'm interessed in Digital Marketing and Social Media Management. I love make various content in graphic design, typography, 3D Modeling, Ux / Ui Design, Webdesign,...well I'm just a guy who loves discover and touch digital.
 
 - 👥 **0** followers · **0** following
 
