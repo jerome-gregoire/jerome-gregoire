@@ -4,7 +4,7 @@
 
 # Gregoire Jerome
 
-> Multimedia Designer
+> Multimedia Designer & Manager
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=jerome-gregoire&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233129214%3Fv%3D4" alt="jerome-gregoire hero visual" />
